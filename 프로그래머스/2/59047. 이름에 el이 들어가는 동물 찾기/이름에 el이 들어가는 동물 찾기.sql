@@ -1,5 +1,5 @@
 -- 코드를 입력하세요
-SELECT ANIMAL_ID, name
-from animal_ins
-where instr(name, 'el') and animal_type = 'dog'
-order by name asc
+select a.animal_id, a.name
+from animal_ins a
+where instr(a.name, 'el') and a.animal_type = 'dog'
+order by a.name, a.animal_id
